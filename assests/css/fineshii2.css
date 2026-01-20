@@ -1,0 +1,45 @@
+.fruits    {
+    background-color: rgb(61, 3, 252);
+    color: rgb(12, 6, 6);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 28px;
+    
+}
+.cars      {
+    background-color: rgb(252, 3, 3);
+    color: rgba(10, 243, 224, 0.952);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 28px;
+    
+}
+.cities    {
+    background-color: rgb(3, 252, 104);
+    color: rgb(243, 3, 3);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 28px;
+    
+}
+#computers {
+    background-color: rgb(252, 247, 3);
+    color: rgb(3, 6, 243);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 28px;
+    
+}
+.messi     {
+    background-color: rgb(3, 252, 233);
+    color: rgb(243, 3, 236);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-size: 28px;
+    font-style: italic;
+}

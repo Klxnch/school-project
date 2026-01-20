@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(253, 251, 251);
+    padding: 30px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f2f0f0;
+}
+th, td {
+    border: 2px solid #0d0e0d;
+    padding: 12px;
+    text-align: center;
+}
+th {
+    background-color: #fd2b06;
+    color: white;
+}
+tr:hover {
+    background-color: #1a05f7;
+}
